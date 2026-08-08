@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Raoul Saha | Développeur Full Stack</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Portfolio de Raoul Saha, Développeur Full Stack au Cameroun. Découvrez mes projets, compétences (React Native, Python, FastAPI, HTML, CSS, JS) et services de développement.">
+    <meta name="keywords" content="Raoul Saha, Développeur Full Stack, Cameroun, React Native, Python, FastAPI, portfolio, développement web, mobile, HTML, CSS, JavaScript">
+    <meta name="author" content="Raoul Saha">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://alonesmart.github.io/">
+    <meta property="og:title" content="Raoul Saha | Développeur Full Stack">
+    <meta property="og:description" content="Découvrez le portfolio de Raoul Saha, Développeur Full Stack spécialisé dans la conception d'applications web et mobiles robustes.">
+    <meta property="og:image" content="https://alonesmart.github.io/assets/images/profile.jpeg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://alonesmart.github.io/">
+    <meta property="twitter:title" content="Raoul Saha | Développeur Full Stack">
+    <meta property="twitter:description" content="Découvrez le portfolio de Raoul Saha, Développeur Full Stack spécialisé dans la conception d'applications web et mobiles robustes.">
+    <meta property="twitter:image" content="https://alonesmart.github.io/assets/images/profile.jpeg">
+
+    <!-- JSON-LD Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Raoul Saha",
+      "jobTitle": "Développeur Full Stack",
+      "url": "https://alonesmart.github.io/",
+      "sameAs": [
+        "https://github.com/Alonesmart",
+        "https://www.linkedin.com/in/raoul-saha-353bba319"
+      ],
+      "knowsAbout": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "React Native",
+        "Python",
+        "FastAPI",
+        "Full Stack Development"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Yaoundé",
+        "addressCountry": "Cameroun"
+      },
+      "description": "Développeur Full Stack au Cameroun concevant des applications Web et Mobile robustes, de la base de données à l'interface utilisateur."
+    }
+    </script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!--================ NAVBAR =================-->
+
+<header>
+
+    <a href="#" class="logo">Raoul Saha</a>
+
+    <nav>
+        <a href="#home">Accueil</a>
+        <a href="#about">À propos</a>
+        <a href="#skills">Compétences</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projets</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="status-pill">
+        <span class="dot"></span>
+        Disponible pour de nouveaux projets
+    </div>
+
+    <button class="menu-btn" aria-label="Menu de navigation">
+        <i class="fas fa-bars"></i>
+    </button>
+
+</header>
+
+<!--================ HERO =================-->
+
+<section class="home" id="home">
+
+    <div class="home-content">
+
+        <p class="eyebrow">Développeur Full Stack — Cameroun</p>
+
+        <h1>Raoul Saha</h1>
+
+        <h2><span id="typing"></span></h2>
+
+        <p class="lede">
+            Je conçois des applications Web et Mobile robustes, du
+            modèle de données à l'interface — avec HTML, CSS,
+            JavaScript, React Native, Python et FastAPI.
+        </p>
+
+        <div class="buttons">
+            <a href="#projects" class="btn">Voir mes projets</a>
+            <a href="#contact" class="btn btn-outline">Me contacter</a>
+        </div>
+
+        <div class="socials">
+            <a href="https://github.com/Alonesmart" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/raoul-saha-353bba319" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+
+    </div>
+
+    <div class="home-image">
+        <img src="assets/images/profile.jpeg" alt="Photo de profil de Raoul Saha">
+    </div>
+
+</section>
+
+<!--================ ABOUT =================-->
+
+<section class="about" id="about">
+
+    <div class="about-image">
+        <img src="assets/images/profile.jpeg" alt="Raoul Saha au travail">
+    </div>
+
+    <div class="about-content">
+
+        <p class="eyebrow">À propos</p>
+        <h2>Ce qui me caractérise</h2>
+
+        <p>
+            Étudiant en Licence Professionnelle Génie Logiciel, je
+            m'intéresse au développement Web et Mobile de bout en
+            bout — de la modélisation des données jusqu'à
+            l'interface. J'aime construire des produits soignés,
+            fiables et pensés pour durer.
+        </p>
+
+        <div class="stats">
+            <div class="stat-row">
+                <span class="stat-number">2+</span>
+                <span class="stat-label">Projets réalisés</span>
+            </div>
+            <div class="stat-row">
+                <span class="stat-number">2+</span>
+                <span class="stat-label">Années d'expérience</span>
+            </div>
+            <div class="stat-row">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Clients satisfaits</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!--================ SKILLS =================-->
+
+<section class="skills" id="skills">
+
+    <p class="eyebrow center">Compétences</p>
+    <h2 class="section-title">Ce que je maîtrise</h2>
+
+    <div class="skills-grid">
+
+        <div class="skills-category">
+            <h3>Frontend & Mobile</h3>
+            <div class="skills-list">
+                <div class="skill">
+                    <span class="skill-name">HTML</span>
+                    <span class="skill-level">
+                        <i class="fas fa-circle"></i><i class="fas fa-circle"></i>
+                        <i class="fas fa-circle"></i><i class="fas fa-circle"></i>
+                        <i class="fas fa-circle"></i>
+                    </span>
+                </div>
+                <div class="skill">
+                    <span class="skill-name">CSS</span>
+                    <span class="skill-level">
+                        <i class="fas fa-circle"></i><i class="fas fa-circle"></i>
+                        <i class="fas fa-circle"></i><i class="fas fa-circle"></i>
+                        <i class="far fa-circle"></i>
+                    </span>
+                </div>
+                <div class="skill">
+                    <span class="skill-name">JavaScript</span>
+                    <span class="skill-level">
+                        <i class="fas fa-circle"></i><i class="fas fa-circle"></i>
+                        <i class="fas fa-circle"></i><i class="far fa-circle"></i>
+                        <i class="far fa-circle"></i>
+                    </span>
+                </div>
+                <div class="skill">
+                    <span class="skill-name">React Native</span>
+                    <span class="skill-level">
+                        <i class="fas fa-circle"></i><i class="fas fa-circle"></i>
+                        <i class="fas fa-circle"></i><i class="fas fa-circle"></i>
+                        <i class="far fa-circle"></i>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <div class="skills-category">
+            <h3>Backend & BDD</h3>
+            <div class="skills-list">
+                <div class="skill">
+                    <span class="skill-name">Python</span>
+                    <span class="skill-level">
+                        <i class="fas fa-circle"></i><i class="fas fa-circle"></i>
+                        <i class="fas fa-circle"></i><i class="fas fa-circle"></i>
+                        <i class="far fa-circle"></i>
+                    </span>
+                </div>
+                <div class="skill">
+                    <span class="skill-name">FastAPI</span>
+                    <span class="skill-level">
+                        <i class="fas fa-circle"></i><i class="fas fa-circle"></i>
+                        <i class="fas fa-circle"></i><i class="far fa-circle"></i>
+                        <i class="far fa-circle"></i>
+                    </span>
+                </div>
+                <div class="skill">
+                    <span class="skill-name">SQL & PostgreSQL</span>
+                    <span class="skill-level">
+                        <i class="fas fa-circle"></i><i class="fas fa-circle"></i>
+                        <i class="fas fa-circle"></i><i class="fas fa-circle"></i>
+                        <i class="far fa-circle"></i>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <div class="skills-category">
+            <h3>Design & Outils</h3>
+            <div class="skills-list">
+                <div class="skill">
+                    <span class="skill-name">Figma</span>
+                    <span class="skill-level">
+                        <i class="fas fa-circle"></i><i class="fas fa-circle"></i>
+                        <i class="fas fa-circle"></i><i class="far fa-circle"></i>
+                        <i class="far fa-circle"></i>
+                    </span>
+                </div>
+                <div class="skill">
+                    <span class="skill-name">Photoshop</span>
+                    <span class="skill-level">
+                        <i class="fas fa-circle"></i><i class="fas fa-circle"></i>
+                        <i class="fas fa-circle"></i><i class="far fa-circle"></i>
+                        <i class="far fa-circle"></i>
+                    </span>
+                </div>
+                <div class="skill">
+                    <span class="skill-name">Git & GitHub</span>
+                    <span class="skill-level">
+                        <i class="fas fa-circle"></i><i class="fas fa-circle"></i>
+                        <i class="fas fa-circle"></i><i class="fas fa-circle"></i>
+                        <i class="far fa-circle"></i>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!--================ SERVICES =================-->
+
+<section class="services" id="services">
+
+    <p class="eyebrow center">Services</p>
+    <h2 class="section-title">Comment je peux aider</h2>
+
+    <div class="services-container">
+
+        <div class="service">
+            <i class="fas fa-mobile-screen"></i>
+            <h3>Applications Mobiles</h3>
+            <p>Développement React Native, du prototype à la mise en production.</p>
+        </div>
+
+        <div class="service">
+            <i class="fas fa-laptop-code"></i>
+            <h3>Développement Web</h3>
+            <p>Sites et applications Web modernes, responsives et performants.</p>
+        </div>
+
+        <div class="service">
+            <i class="fas fa-server"></i>
+            <h3>Backend API</h3>
+            <p>Conception d'API avec FastAPI, Python et bases de données relationnelles.</p>
+        </div>
+
+        <div class="service">
+            <i class="fas fa-palette"></i>
+            <h3>Design graphique</h3>
+            <p>Identité visuelle et maquettes UI/UX pensées pour l'usage réel.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!--================ PROJECTS =================-->
+
+<section class="projects" id="projects">
+
+    <p class="eyebrow center">Projets</p>
+    <h2 class="section-title">Une sélection de mon travail</h2>
+
+    <div class="projects-container">
+        <div class="project">
+            <img src="assets/images/i4.jpg" alt="Capture d'écran de l'application TaskManager">
+            <div class="overlay">
+                <h3>TaskManager</h3>
+                <p style="font-size: 1.4rem; color: var(--muted); margin-bottom: 10px;">
+                    Application mobile de gestion de tâches et de projets en temps réel, connectée à une API REST.
+                </p>
+                <div class="tags">
+                    <span>React Native</span>
+                    <span>FastAPI</span>
+                    <span>Python</span>
+                </div>
+                <div class="project-actions">
+                    <a href="https://github.com/Alonesmart/TASKMANAGER"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="project">
+            <img src="assets/images/project2.jpg" alt="Capture d'écran de l'application MboaMarket">
+            <div class="overlay">
+                <h3>MboaMarket</h3>
+                <p style="font-size: 1.4rem; color: var(--muted); margin-bottom: 10px;">
+                    Plateforme e-commerce reliant les producteurs locaux aux consommateurs camerounais.
+                </p>
+                <div class="tags">
+                    <span>React Native</span>
+                    <span>FastAPI</span>
+                    <span>PostgreSQL</span>
+                </div>
+                <div class="project-actions">
+                    <a href="https://github.com/Alonesmart/mboamarket"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!--================ CONTACT =================-->
+
+<section class="contact" id="contact">
+
+    <p class="eyebrow center">Contact</p>
+    <h2 class="section-title">Parlons de votre projet</h2>
+
+    <form id="contact-form">
+        <input type="text" name="user_name" placeholder="Nom" aria-label="Votre nom" required>
+        <input type="email" name="user_email" placeholder="Email" aria-label="Votre adresse email" required>
+        <input type="text" name="subject" placeholder="Sujet" aria-label="Sujet du message">
+        <textarea name="message" rows="7" placeholder="Votre message" aria-label="Contenu de votre message" required></textarea>
+        <button type="submit">Envoyer</button>
+    </form>
+
+</section>
+
+<!--================ FOOTER =================-->
+
+<footer>
+
+    <h2>Raoul Saha</h2>
+    <p>Développeur Full Stack • React Native • Python • FastAPI</p>
+
+    <div class="footer-social">
+        <a href="https://github.com/Alonesmart" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/raoul-saha-353bba319" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+    </div>
+
+    <p class="fine-print">© 2026 Raoul Saha. Tous droits réservés.</p>
+
+</footer>
+
+<!-- Scroll Top -->
+<button id="scrollTop" aria-label="Retour en haut">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- JS -->
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script type="text/javascript">
+   (function(){
+      // Remplace "YOUR_PUBLIC_KEY" par ta clé publique EmailJS
+      emailjs.init({
+        publicKey: "YOUR_PUBLIC_KEY",
+      });
+   })();
+</script>
+<script src="script.js"></script>
+
+</body>
+</html>
