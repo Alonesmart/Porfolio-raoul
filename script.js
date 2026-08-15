@@ -113,36 +113,41 @@ scrollTopBtn.addEventListener("click", () => {
 });
 
 // ==========================================
-// ANIMATION AU SCROLL
+// ANIMATION AU SCROLL (IntersectionObserver - compatible Android)
 // ==========================================
 
 const revealElements = document.querySelectorAll(
     ".service, .project, .skills-category, .about-image, .about-content"
 );
 
-function reveal() {
+if ("IntersectionObserver" in window) {
+    // Méthode moderne — très fiable sur Android Chrome
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("show");
+                observer.unobserve(entry.target); // arrêter de surveiller une fois visible
+            }
+        });
+    }, { threshold: 0.1 });
 
-    revealElements.forEach((element) => {
+    revealElements.forEach((el) => observer.observe(el));
 
-        const windowHeight = window.innerHeight;
-
-        const revealTop = element.getBoundingClientRect().top;
-
-        const revealPoint = 120;
-
-        if (revealTop < windowHeight - revealPoint) {
-
-            element.classList.add("show");
-
-        }
-
-    });
-
+} else {
+    // Fallback pour anciens navigateurs
+    function reveal() {
+        revealElements.forEach((element) => {
+            const windowHeight = window.innerHeight;
+            const revealTop = element.getBoundingClientRect().top;
+            if (revealTop < windowHeight - 80) {
+                element.classList.add("show");
+            }
+        });
+    }
+    window.addEventListener("scroll", reveal);
+    reveal();
 }
 
-window.addEventListener("scroll", reveal);
-
-reveal();
 
 // ==========================================
 // LIENS ACTIFS DU MENU
